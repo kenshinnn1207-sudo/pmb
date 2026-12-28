@@ -3,7 +3,8 @@
     "type": "module",
     "scripts": {
         "build": "[my-framework] build --output public",
-        "dev": "vite"
+        "dev": "vite",
+        "outputDirectory": "dist"
     },
     "devDependencies": {
         "@tailwindcss/vite": "^4.0.0",
